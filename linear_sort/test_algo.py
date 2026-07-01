@@ -1,4 +1,4 @@
-from linear_sort.algo import bubble_sort, insertion_sort, selection_sort
+from linear_sort.algo import bubble_sort, counting_sort, insertion_sort, selection_sort
 
 
 def test_insertion_sort():
